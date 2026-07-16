@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Abdur Rahman",
+    "role": "Web Developer",
+    "img": "./src/assets/mypic.jpg",
+    "like": "57k",
+    "comment": "10k",
+    "share": "4k"
+  },
+  {
+    "id": 2,
+    "name": "John Doe",
+    "role": "Web Designer",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9us0MxB35Wv3z03TJFrxhub-WyxqpBKAsjQ&s",
+    "like": "57k",
+    "comment": "10k",
+    "share": "4k"
+  },
+  {
+    "id": 3,
+    "name": "Mike",
+    "role": "AI Engineer",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQY9SRsi3j5OKr7Ta5wIlIJ35EOONmuCQnWWw&s",
+    "like": "57k",
+    "comment": "10k",
+    "share": "4k"
+  },
+  {
+    "id": 4,
+    "name": "Wood",
+    "role": "Programmer",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFMv3xXUWQ_UymielHwEcjmvimnByuE_ohtw&s",
+    "like": "32k",
+    "comment": "2k",
+    "share": "5k"
+  }
+]
