@@ -1,0 +1,23 @@
+// new
+install react with vite👇👇
+
+npm create vite@latest
+
+cd file-name
+npm install
+npm run dev
+
+
+
+
+
+
+
+// old
+install react with old style👇👇
+
+npx create-react-app file-name
+
+cd file-name
+npm start <-- to run the app
+
