@@ -1,0 +1,30 @@
+👉Basic Of REACT:👈
+
+❗JSX (JavaScript XML) 
+  --> Mix of JavaScript and HTML. can't return multiple things. so create a div and place all the element inside it.
+
+❗Components 
+  --> a component(like function) is a reusable piece of UI. one component can contain others.
+
+❗Props (Properties)
+  --> key-value pair 
+
+❗State
+  --> is a variable that can change over time. 
+  --> const [count, setCount] = useState(0); // to change the state value we have to use setCount function
+
+❗Date Flow
+  --> React uses one-way data flow, from parent to child via props.
+  --> State is local to component
+
+❗Hooks
+  --> Hooks let you use state, lifecycle, refs, and context in function components
+  --> useEffect
+  --> only call hook inside React functions before return()
+
+❗Virtual DOM
+  --> React uses virtual DOM to represent the DOM.
+  --> virtual DOM is a copy of the real DOM.
+  --> React uses virtual DOM to compare with real DOM and make changes - doesn't change the entire real DOM, it only changes the part of the real DOM that has been changed in the virtual DOM.
+
+‼️❓❌❗✅👇
