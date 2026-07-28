@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@layer components {
+  .link-fx {
+    /* Base Styles & Scale Click */
+    @apply relative inline-block active:scale-95;
+    
+    /* Underline Setup */
+    background-image: linear-gradient(red, red);
+    background-position: 0% 100%;
+    background-repeat: no-repeat;
+    background-size: 0% 3px; /* Start at 0% width */
+    transition: all 0.3s ease;
+  }
+
+  .link-fx:hover {
+    background-size: 100% 3px; /* Animate to 100% width */
+  }
+}
+
+body {
+  background-color: black;
+  color: white;
+  overflow-x: hidden;
+}
+
