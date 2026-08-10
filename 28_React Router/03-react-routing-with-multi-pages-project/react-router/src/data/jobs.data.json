@@ -1,0 +1,83 @@
+{
+  "jobs": [
+    {
+    "id": 1,
+    "title": "Software Engineer",
+    "company": "Acme Inc.",
+    "salary": "$80,000",
+    "location": "New York, NY",
+    "description": "We are looking for a skilled software engineer to join our team. The ideal candidate will have experience with JavaScript, React, and Node.js."
+    },
+    {
+    "id": 2,
+    "title": "Product Manager",
+    "company": "XYZ Corp.",
+    "salary": "$90,000",
+    "location": "San Francisco, CA",
+    "description": "We are looking for a talented product manager to lead our product development effort. The ideal candidate will have experience with agile methodologies and product management."
+    },
+    {
+    "id": 3,
+    "title": "Data Scientist",
+    "company": "Data Inc.",
+    "salary": "$100,000",
+    "location": "Seattle, WA",
+    "description": "We are looking for a talented data scientist to join our team. The ideal candidate will have experience with Python, machine learning, and data analysis."
+    },
+    {
+    "id": 4,
+    "title": "UX Designer",
+    "company": "Design Co.",
+    "salary": "$70,000",
+    "location": "Los Angeles, CA",
+    "description": "We are looking for a talented UX designer to join our team. The ideal candidate will have experience with user research, wireframing, and user testing."
+    }, 
+    {
+    "id": 5,
+    "title": "Marketing Manager",
+    "company": "Marketing Inc.",
+    "salary": "$60,000",
+    "location": "Chicago, IL",
+    "description": "We are looking for a talented marketing manager to join our team. The ideal candidate will have experience with social media marketing, email marketing, and online advertising."
+    },
+    {
+    "id": 6,
+    "title": "Sales Representative",
+    "company": "Sales Co.",
+    "salary": "$50,000",
+    "location": "Dallas, TX",
+    "description": "We are looking for a talented sales representative to join our team. The ideal candidate will have experience with cold calling, lead generation, and sales negotiation."
+    }, 
+    {
+    "id": 7,
+    "title": "Full Stack Developer",
+    "company": "Tech Co.",
+    "salary": "$120,000",
+    "location": "Denver, CO",
+    "description": "We are looking for a talented full stack developer to join our team. The ideal candidate will have experience with JavaScript, React, Node.js, and MongoDB."
+    }, 
+    {
+    "id": 8,
+    "title": "Graphic Designer",
+    "company": "Design Co.",
+    "salary": "$65,000",
+    "location": "San Francisco, CA",
+    "description": "We are looking for a talented graphic designer to join our team. The ideal candidate will have experience with Adobe Illustrator, Adobe Photoshop, and graphic design principles."
+    },
+    {
+    "id": 9,
+    "title": "HR Manager",
+    "company": "HR Inc.",
+    "salary": "$75,000",
+    "location": "Boston, MA",
+    "description": "We are looking for a talented HR manager to join our team. The ideal candidate will have experience with recruiting, employee relations, and talent management."
+    }, {
+    "id": 10,
+    "title": "Customer Support Representative",
+    "company": "Support Co.",
+    "salary": "$55,000",
+    "location": "Miami, FL",
+    "description": "We are looking for a talented customer support representative to join our team. The ideal candidate will have experience with customer service, email support, and phone support."
+    }
+  ]
+}

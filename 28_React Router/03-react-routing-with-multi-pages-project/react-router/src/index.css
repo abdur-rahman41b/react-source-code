@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+@tailwind utilities;
+
+@layer utilities {
+  .page-title {
+    @apply text-[2.8rem] font-medium text-center mt-4;
+  }
+}
+
+html, body {
+  background-color: white;
+  color: black;
+}
